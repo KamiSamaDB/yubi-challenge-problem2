@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "illiquid-pricer"
+version = "1.0.0"
+description = "Illiquid fixed-income valuation engine with conformally calibrated uncertainty"
+requires-python = ">=3.12,<3.14"
+dependencies = ["numpy==2.5.5", "matplotlib==3.11.2"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[project.scripts]
+illiquid-pricer = "illiquid_pricer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+addopts = "-q"

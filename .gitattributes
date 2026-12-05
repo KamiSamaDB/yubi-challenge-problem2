@@ -1,0 +1,4 @@
+# Store text files with LF so Linux evaluators get byte-identical files.
+* text=auto eol=lf
+# Vendored market data must stay byte-exact (checked against data/SHA256SUMS).
+data/** -text
