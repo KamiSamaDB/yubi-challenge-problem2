@@ -8,7 +8,7 @@
 
 **GitHub Repository Link:** https://github.com/KamiSamaDB/yubi-challenge-problem2.git
 
-**Target Commit Hash:** [Exact 7-to-40 character SHA]
+**Target Commit Hash:** 297bdd3e1c3827d97506a31d8c753d421a381bf9
 
 ## 1. Problem Definition
 Most fixed-income instruments trade rarely, yet must be marked daily. The engine infers today's price of a bond whose last print may be weeks old, with sound confidence: a "90% interval" must contain 90% of future prints, for liquid and illiquid bonds, including in stress.
